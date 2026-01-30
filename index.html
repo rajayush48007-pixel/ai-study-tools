@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Study Tools | Learn Smarter</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding-bottom: 80px;
+    }
+
+    .section-title {
+      margin: 50px 0 25px;
+      font-size: 1.8rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .tools {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(15px);
+      border-radius: 18px;
+      padding: 25px;
+      transition: 0.4s ease;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.03);
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      opacity: 0.9;
+      margin-bottom: 15px;
+    }
+
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      color: #fff;
+      background: linear-gradient(45deg, #ff512f, #dd2476);
+      padding: 8px 18px;
+      border-radius: 25px;
+      font-size: 0.9rem;
+      transition: 0.3s;
+    }
+
+    .card a:hover {
+      opacity: 0.85;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: rgba(0,0,0,0.3);
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+
+    footer span {
+      color: #ff6a88;
+      font-weight: 600;
+    }
+
+    @media(max-width:600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌍 AI Study Tools</h1>
+    <p>Explore the best AI-powered learning tools used around the world</p>
+  </header>
+
+  <div class="container">
+
+    <h2 class="section-title">📚 Study & Learning</h2>
+    <div class="tools">
+      <div class="card">
+        <h3>ChatGPT</h3>
+        <p>AI tutor for concepts, notes, doubts, and exam preparation.</p>
+        <a href="https://chat.openai.com" target="_blank">Visit</a>
+      </div>
+
+      <div class="card">
+        <h3>Khanmigo</h3>
+        <p>AI-powered learning assistant by Khan Academy.</p>
+        <a href="https://www.khanacademy.org/khan-labs" target="_blank">Visit</a>
+      </div>
+
+      <div class="card">
+        <h3>Socratic</h3>
+        <p>Google AI app to solve homework with explanations.</p>
+        <a href="https://socratic.org" target="_blank">Visit</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">✍️ Writing & Notes</h2>
+    <div class="tools">
+      <div class="card">
+        <h3>Notion AI</h3>
+        <p>Smart notes, summaries, and study planning.</p>
+        <a href="https://www.notion.so/product/ai" target="_blank">Visit</a>
+      </div>
+
+      <div class="card">
+        <h3>Grammarly</h3>
+        <p>Improve writing, grammar, and clarity with AI.</p>
+        <a href="https://www.grammarly.com" target="_blank">Visit</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">💻 Coding & Research</h2>
+    <div class="tools">
+      <div class="card">
+        <h3>GitHub Copilot</h3>
+        <p>AI coding assistant for faster learning and development.</p>
+        <a href="https://github.com/features/copilot" target="_blank">Visit</a>
+      </div>
+
+      <div class="card">
+        <h3>Perplexity AI</h3>
+        <p>AI-powered research engine with sources.</p>
+        <a href="https://www.perplexity.ai" target="_blank">Visit</a>
+      </div>
+    </div>
+
+    <h2 class="section-title">🎨 Design & Creativity</h2>
+    <div class="tools">
+      <div class="card">
+        <h3>Canva AI</h3>
+        <p>Create presentations, posters, and study visuals.</p>
+        <a href="https://www.canva.com" target="_blank">Visit</a>
+      </div>
+
+      <div class="card">
+        <h3>DALL·E</h3>
+        <p>Generate images for projects and creativity.</p>
+        <a href="https://openai.com/dall-e" target="_blank">Visit</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with ❤️ for learners | <span>AI Study Tools</span>
+  </footer>
+
+</body>
+</html>
